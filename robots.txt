@@ -1,4 +1,9 @@
-User-agent: *
-Allow: /
+# SITO IN COSTRUZIONE
+# Il sito vero e' in lavorazione: tenuto fuori dall'indice finche' non e' pronto.
+# AL LANCIO: ripristinare questo file (vedi git) e rimettere la riga Sitemap.
 
-Sitemap: https://loscarabocchio.it/sitemap.xml
+User-agent: *
+Allow: /$
+Disallow: /anteprima
+Disallow: /artisti/
+Disallow: /atelier
